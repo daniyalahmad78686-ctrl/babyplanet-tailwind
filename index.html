@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <title>Baby Planet</title>
+</head>
+
+<body class="m-0 p-0">
+
+    <div class="sticky top-0 z-50">
+
+        <!-- NAVBAR STARTS FROM HERE-->
+        <nav class="w-full h-[91px] bg-white">
+            <div class="w-full h-full px-[14px] flex items-center justify-between gap-3">
+                <div class="shrink-0">
+                    <img src="https://babyplanet.pk/cdn/shop/files/Furrrent-Logo-footer.png?v=1685373043&width=215"
+                        alt="Baby Planet Logo" class="w-[160px] h-auto object-contain">
+                </div>
+                <div class="hidden md:flex w-full max-w-[645px] h-[46px]
+                            rounded-full border border-[#e5e5e5]
+                            bg-[#fafafa] items-center relative shadow-sm">
+                    <input type="text" placeholder="Search for products" class="w-full h-full pl-[17px] pr-[140px]
+                        rounded-full outline-none bg-transparent
+                        text-[13px] text-gray-600
+                        placeholder:text-[#999]">
+                    <button class="absolute right-[2px] top-[2px]
+                        h-[40px] w-[130px] rounded-full
+                        bg-[#a0449b] text-white text-[13px]
+                        font-semibold hover:bg-[#8f368a] transition">
+                        search
+                    </button>
+                </div>
+                <div class="flex items-center gap-3 md:gap-[21px] text-[#888] shrink-0">
+                    <button class="md:hidden hover:text-[#a0449b] transition">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                    <button class="hover:text-[#a0449b] transition cursor-pointer text-[22px]">
+                        <i class="fa-regular fa-user"></i>
+                    </button>
+                    <button class="relative hover:text-[#a0449b] transition cursor-pointer text-[22px]">
+                        <i class="fa-regular fa-heart"></i>
+                        <span class="absolute -top-[7px] -right-[8px]
+                            w-[16px] h-[16px] rounded-full bg-[#a0449b]
+                            text-white text-[10px] flex items-center justify-center">
+                            0
+                        </span>
+                    </button>
+                    <button class="relative hover:text-[#a0449b] transition cursor-pointer text-[22px]">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="absolute -top-[7px] -right-[7px]
+                            w-[16px] h-[16px] rounded-full bg-[#a0449b]
+                            text-white text-[10px] flex items-center justify-center">
+                            0
+                        </span>
+                    </button>
+                    <span class="text-[13px] text-[#888] whitespace-nowrap">
+                        Rs.0
+                    </span>
+                </div>
+            </div>
+        </nav>
+        <!-- NAVBAR ENDS HERE -->
+
+        <!-- CATEGORY-SECTION STARTS -->
+
+        <nav class="hidden lg:flex w-full h-[52px]
+                    bg-[#a0449b] items-center justify-around
+                    px-3 text-white">
+            <a href="#" class="text-[13px] hover:text-gray-200">
+                HOME
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                FASHION
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                GEAR
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                FEEDING
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                BATH
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                SAFETY
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                TOYS
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                DIAPERING
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                NURSERY
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                MOMS
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                SCHOOL
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="flex items-center gap-1 text-[13px] hover:text-gray-200">
+                BIRTHDAY
+                <i class="fa-solid fa-angle-down text-[9px] text-[#ce9bc9]"></i>
+            </a>
+            <a href="#" class="relative text-[13px] hover:text-gray-200">
+                SALE
+            </a>
+            <a href="#" class="text-[13px] hover:text-gray-200 whitespace-nowrap">
+                NEW ARRIVAL
+            </a>
+        </nav>
+        <!-- CATEGORY-SECTION ENDS -->
+
+    </div>
+
+
+    <!-- HERO-IMG STARTS -->
+
+    <div>
+        <img src="https://babyplanet.pk/cdn/shop/files/06-hp081026.png?v=1791629459&width=1400" alt="">
+    </div>
+
+    <!-- HER0-IMG ENDS -->
+
+    <!-- SCAN -SECTION STARTS -->
+
+    <div class="mt-15 mx-7">
+        <img src="https://babyplanet.pk/cdn/shop/files/above_footer_copy_2.png?v=1791569564&width=1400" alt="">
+    </div>
+
+    <!-- SCAN -SECTION ENDS -->
+
+    <!-- baby-image starts  -->
+
+    <div class="grid grid-cols-2 mx-5 mt-10 gap-5 lg:flex">
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/02-hp081026.png?v=1791629374&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/03-hp081026.png?v=1791629381&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/04-hp081026.png?v=1791629388&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/05-hp081026.png?v=1791629400&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+    </div>
+    <!-- baby-image ends  -->
+
+
+
+    <div class="grid grid-cols-2 mx-4 gap-5 mt-10">
+        <!-- First Image -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/summer_clearance.png?v=1788781064&width=700"
+                alt="Summer Clearance" class="w-full h-auto block">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- Second Image -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/05-hp030926.png?v=1788436785&width=700" alt="Winter Drops"
+                class="w-full h-auto block">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+    </div>
+
+
+    <!-- BEST-SELLERS-SECTION  STARTS-->
+
+
+    <section class="w-full px-3 py-10">
+        <div class="flex items-center gap-4">
+            <div class="flex-1 h-px bg-gray-300"></div>
+            <div class="text-center shrink-0">
+                <h2 class="text-[40px] leading-[1.1] font-normal text-[#A05298]">
+                    Best Sellers
+                </h2>
+                <p class="text-sm italic text-[#999999]">
+                    Enjoy all the best products
+                </p>
+            </div>
+            <div class="flex-1 h-px bg-gray-300"></div>
+        </div>
+    </section>
+    <!-- BEST-SELLERS-SECTION ENDS -->
+
+
+    <!-- HOVER-IMG STARTS  -->
+
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5 p-5">
+        <!-- Product 1 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -25%
+                </span>
+                <!-- First Image -->
+                <img src="https://babyplanet.pk/cdn/shop/files/B120001025481100_84023698-2153-4082-a1b4-da3eeccc3114.png?v=1793007830&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <!-- Hover Image -->
+                <img src="https://babyplanet.pk/cdn/shop/files/B120001025481100-2_c248fe4d-de85-430c-b738-777ce2465737.png?v=1793007830&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate">
+                    Kids Fleece Tracksuit for Boys...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.2,395</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.1,795</span>
+                </div>
+                <button
+                    class="cursor-pointer w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300">
+                    Quick Shop <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -25%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B120001025311100_ac341572-72bc-4624-9252-10c58c444dbd.png?v=1793007790&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B120001025311100-2_d1671a2a-5a89-4436-9e37-5185b3f51f4a.png?v=1793007789&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate">
+                    Kids Fleece Tracksuit for Girls...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.2,395</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.1,795</span>
+                </div>
+                <button
+                    class="w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Quick Shop
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -24%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B204001020080800_c602ca52-904e-4503-9d4a-90e6de8699de.png?v=1792080565&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B204001020080800-2_c73f3c51-d40b-4d44-ab90-c324cf64c6d1.png?v=1792080566&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate">
+                    Baby Fleece Romper Strawberry...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.1,695</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.1,295</span>
+                </div>
+                <button
+                    class="w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Quick Shop
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -23%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001166152300-500001_d8e2b073-ec23-4d39-9629-1ba57b392765.png?v=1791803631&width=600"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001166152300-500002_ff0d3dc4-bef8-4a01-a643-3add13f2158d.png?v=1791803631&width=600"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate">
+                    Girls Flexible Velvet Tights...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.1,295</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.995</span>
+                </div>
+                <button
+                    class="w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Quick Shop
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -23%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001076762205-0001-11_426a95bd-c1a3-4c08-b757-ca0b4efb9139.png?v=1757653020&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001076792505-200001_45b12a32-5555-4243-908a-db857ec939e3.png?v=1790696607&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate">
+                    Kids Rib Innerwear White...
+                </p>
+                <div class="mt-2">
+                    <span class="text-[#aa51a1] font-semibold">Rs.680 - Rs.995</span>
+                </div>
+                <button
+                    class="mt-10 w-full border border-gray-300 rounded-xl py-3 mt-5 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Quick Shop
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- HOVER-IMG ENDS  -->
+
+    <!-- VIEW BUTTON STARTS  -->
+
+    <div class="flex justify-center mt-10">
+        <button
+            class="border-2 border-[#a6489c] p-[2px] px-4 rounded-[26px] text-sm text-[#a6489c] cursor-pointer transition-colors duration-600 hover:bg-[#a6489c] hover:text-white active:scale-95">View
+            All <i class="fa-solid fa-arrow-right-long"></i>
+        </button>
+    </div>
+    <!-- VIEW BUTTON ENDS  -->
+
+
+    <!-- baby-product-images starts  -->
+
+    <div class="grid grid-cols-2 mx-5 mt-10 gap-5 lg:flex lg:grid lg:grid-cols-4">
+        <!-- img-1  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/07-hp081026.png?v=1791629840&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-2  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/08-hp081026.png?v=1791629866&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-3  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/13-hp081026.png?v=1791630114&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-4  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/09-hp081026_1bf85540-b650-4cd9-b815-d6784727cfbb.png?v=1791630125&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-5  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/10-hp081026.png?v=1791630139&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-6  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/15-hp081026.png?v=1791630148&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-7  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/17-hp081026.png?v=1791630357&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-8  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/18-hp081026.png?v=1791630232&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+    </div>
+    <!-- baby-product-images ends  -->
+
+
+    <!-- NEW-ARRIVALS-SECTION  STARTS-->
+
+
+    <section class="w-full px-3 py-10">
+        <div class="flex items-center gap-4">
+            <div class="flex-1 h-px bg-gray-300"></div>
+            <div class="text-center shrink-0">
+                <h2 class="text-[40px] leading-[1.1] font-normal text-[#A05298]">
+                    New Arrivals
+                </h2>
+                <p class="text-sm italic text-[#999999]">
+                    Discover what's new!
+                </p>
+            </div>
+            <div class="flex-1 h-px bg-gray-300"></div>
+        </div>
+    </section>
+    <!-- NEW-ARRIVALS-SECTION ENDS -->
+
+    <!-- NEW-ARRIVALS-IMAGES STARTS -->
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-5 p-5">
+        <!-- Product 1 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -20%
+                </span>
+                <!-- First Image -->
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001213440003_6ad91662-6034-4d1f-9a47-e28cd8d24fbc.png?v=1788267721&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <!-- Hover Image -->
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001213450003-00001_f8f62d3c-7969-405f-8e0d-3a5a3dcdedc8.png?v=1788784771&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate font-bold cursor-pointer hover:text-[#a6489c]">
+                    Baby Soft Cotton Pajama Set...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.2,995</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.2,395</span>
+                </div>
+                <button
+                    class="cursor-pointer w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300">
+                    Quick Shop <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -22%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001214150000_cba2804d-5529-4898-bb3f-5474b270558a.png?v=1788267664&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B187001214150000-2_42b8657b-2718-4faf-b951-6f4e76a9f698.png?v=1788267664&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate cursor-pointer hover:text-[#a6489c] font-bold">
+                    Baby Frock Pajma Set purpl...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.2,295</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.1,795</span>
+                </div>
+                <button
+                    class="w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Quick Shop
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -25%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B187003017120000_e7e416cf-083b-459c-bbac-a46cc2f2b907.png?v=1787926382&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B187003017120000-2_b66dd37d-59c6-4201-bf03-be52b6c9632b.png?v=1787926382&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate cursor-pointer hover:text-[#a6489c] font-bold">
+                    Baby 5Pcs Tableware Set Bro...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.3,695</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.1,565</span>
+                </div>
+                <button
+                    class="w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Quick Shop
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -25%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B187010006120000_28a74a1a-0f2d-404d-beda-a04e831edadf.png?v=1787926331&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B187010006120000-2_1aa9e073-3c57-4dd4-a22a-e75504742cb2.png?v=1787926331&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate cursor-pointer hover:text-[#a6489c] font-bold">
+                    Steel Tumbler Purple 1100MI -...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.3,995</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.2,995</span>
+                </div>
+                <button
+                    class="w-full border border-gray-300 rounded-xl py-3 mt-10 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Quick Shop
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="border border-gray-200 rounded-xl overflow-hidden">
+            <div class="relative group overflow-hidden">
+                <span
+                    class="absolute top-4 left-4 z-10 bg-pink-600 text-white rounded-full w-12 h-12 flex items-center justify-center text-sm">
+                    -23%
+                </span>
+                <img src="https://babyplanet.pk/cdn/shop/files/B187010006200000_ab85b07b-bdbb-4037-83ab-72eb6b4bd22a.png?v=1787926269&width=400"
+                    class="w-full h-60 object-cover transition-opacity duration-500 group-hover:opacity-0">
+                <img src="https://babyplanet.pk/cdn/shop/files/B187010006200000-2_e40f235b-ea58-4ed5-a299-8e5fceb9b513.png?v=1787926269&width=400"
+                    class="absolute inset-0 w-full h-60 object-cover opacity-0 transition-opacity duration-900 group-hover:opacity-100 cursor-pointer">
+            </div>
+            <div class="p-4">
+                <p class="text-gray-500 text-sm truncate hover:text-[#a6489c] cursor-pointer font-bold">
+                    Steel Insulated Tumbler Straw...
+                </p>
+                <div class="mt-2">
+                    <span class="text-gray-400 line-through text-sm">Rs.4,295</span>
+                    <span class="text-[#aa51a1] font-semibold">Rs.3,395</span>
+                </div>
+                <button
+                    class="mt-10 w-full border border-gray-300 rounded-xl py-3 mt-5 flex justify-between px-4 text-[#b76aaf] hover:bg-[#a6489c] hover:text-white transition duration-300 cursor-pointer">
+                    Add to Cart
+                    <i class="fa-solid fa-cart-shopping mt-1"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW-ARRIVALS-IMAGES ENDS -->
+
+    <!-- KIDS-FASHION-SECTION STARTS  -->
+
+    <div class="bg-[#9d674d] h-17 mt-15 mx-5 rounded-2xl">
+        <p class="text-white text-5xl flex justify-center font-bold">Kid's Fashion</p>
+    </div>
+
+    <!-- KIDS-FASHION-SECTION ENDS  -->
+
+    <!-- KIDS-FASHION-IMAGES-SECTION STARTS  -->
+
+    <div class="grid grid-cols-2 mx-5 mt-10 gap-5 lg:flex lg:grid lg:grid-cols-4">
+        <!-- img-1  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/22-hp081026_25fa8ace-8e0d-43bd-a72b-37e2a6e86150.png?v=1791630558&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-2  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/20-hp081026_72004d4c-7344-42ba-b618-8cf3b05eb29a.png?v=1791630579&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-3  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/21-hp081026_6807e317-a680-4480-b006-98208d015a10.png?v=1791630591&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-4  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/20-hp081026_7f6e7dc7-ed42-4c0b-a888-d33532b5eef2.png?v=1791630677&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-5  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/26-hp081026_b003d4cc-a7d4-4904-8804-56198fdb054a.png?v=1791630669&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-6  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/24-hp081026.png?v=1791630723&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-7  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/25-hp081026.png?v=1791630739&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-8  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/27-hp081026.png?v=1791630760&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+    </div>
+
+    <!-- KIDS-FASHION-IMAGES-SECTION ENDS  -->
+
+    <!-- FOOT-WEAR-SECTION STARTS  -->
+
+    <div class="bg-[#7c6e53] h-17 mt-15 mx-5 rounded-2xl">
+        <p class="text-white text-5xl flex justify-center font-bold">FootWear</p>
+    </div>
+
+    <!-- FOOT-WEAR-SECTION ENDS  -->
+
+    <!-- FOOT-WEAR-IMAGES-SECTION STARTS  -->
+
+    <div class="grid grid-cols-2 mx-5 mt-10 gap-5 lg:flex lg:grid lg:grid-cols-4">
+        <!-- img-1  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/29-hp081026.png?v=1791630836&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-2  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/32-hp081026.png?v=1791630846&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-3  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/30-hp081026.png?v=1791630851&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-4  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/31-hp081026.png?v=1791630857&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+    </div>
+
+    <!-- FOOT-WEAR-IMAGES-SECTION ENDS  -->
+
+
+    <!-- MORE-TO-EXPLORE-SEC STARTS  -->
+
+    <div class="bg-[#628b9f] h-17 mt-15 mx-5 rounded-2xl">
+        <p class="text-white text-5xl flex justify-center font-bold">More to Explore</p>
+    </div>
+
+    <!-- MORE-TO-EXPLORE-SEC STARTS  -->
+
+    <!-- MORE-TO-EXPLORE-IMAGES-SECTION STARTS  -->
+
+    <div class="grid grid-cols-2 mx-5 mt-10 gap-5 lg:flex lg:grid lg:grid-cols-4">
+        <!-- img-1  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/diapering_aa4d9b1e-0295-4373-8ebc-f82a2fbf59e4.png?v=1784900156&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-2  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/bath.png?v=1784900178&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-3  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/feeding_69ca2fbb-b840-468f-b984-8e4c8ecc4507.png?v=1784900186&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-4  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/nursery_b855ce21-387e-46bf-9955-507bb4fd1bf0.png?v=1784900194&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-5  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/schooling.png?v=1784900224&width=400" alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-6 -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/moms_33138036-015a-40c0-84d4-2f98e8f1068b.png?v=1784900209&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+        <!-- img-7  -->
+
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/gear_eafe6f5f-2810-439d-a392-d214c00056f5.png?v=1784900232&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+
+        <!-- img-8  -->
+        <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
+            <img src="https://babyplanet.pk/cdn/shop/files/toys_3dde3fa7-217c-42f4-8f4e-5ab759b0485b.png?v=1784900245&width=400"
+                alt="">
+            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+        </div>
+    </div>
+
+    <!-- MORE-TO-EXPLORE-IMAGES-SECTION ENDS  -->
+
+    <!-- SCAN -SECTION STARTS -->
+    <div class="mt-15 mx-7 group relative cursor-pointer">
+        <img src="https://babyplanet.pk/cdn/shop/files/above_footer_copy_7567fc83-0ac6-4517-b4d7-5414fc7b3ff7.png?v=1791291118&width=1400"
+            alt="">
+        <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
+    </div>
+    <!-- SCAN -SECTION ENDS -->
+
+    <!-- FOOTER-SEC-STARTS -->
+
+    <div class="bg-[#f5f5f5] mt-10 py-12 px-5 md:px-10 lg:px-16">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
+            <div>
+                <h2 class="text-[#a6489c] text-[18px] font-medium text-center mb-8">
+                    Online Baby Store
+                </h2>
+                <p class="text-[#7a8482] text-[15px] leading-[1.8] text-justify">
+                    Baby Planet is simply the one stop solution for all your baby
+                    needs. At Baby Planet, our mission is to provide the best baby
+                    brands and products to parents in Pakistan. We offer
+                    market-competitive rates and the convenience of prompt home
+                    delivery across all cities in the country. Whether you're
+                    looking for everyday essentials like diapers and formula milk
+                    or stylish apparel, equipment, and toys, Baby Planet has you
+                    covered. Feel free to explore our extensive range of skin care
+                    products, toys, clothes, diapers, and footwear on our website.
+                    We're here to make parenting easier and more delightful for you!
+                </p>
+            </div>
+            <div>
+                <h2 class="text-[#a6489c] text-[18px] font-medium text-center mb-8">
+                    Baby Products Online Shopping
+                </h2>
+                <p class="text-[#7a8482] text-[15px] leading-[1.8] text-justify">
+                    Before online shopping, it was a tedious and difficult job for
+                    parents to shop for their kids. With Baby Planet, now you can
+                    get the best products available in the market from top brands
+                    at affordable prices. Apart from that, our seasonal promotions,
+                    sales, and discount offers will make your online shopping
+                    experience even better. Choose from our extensive range of
+                    baby products and pay cash on delivery. If in case you do not
+                    like our product(s), you can avail a full refund or replacement.
+                </p>
+                <p class="text-[#7a8482] text-[15px] leading-[1.8] mt-6">
+                    *All orders will be delivered at a flat shipping rate of PKR 200.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-[#a6489c] h-225 mt-10 text-center">
+        <div>
+            <p class="text-white font-bold text-2xl">Address</p>
+            <p class="text-white">Baby planet warehouse, Block A, Zacotex buildings, 1km roohi naala, 22km ferozepur
+                road.
+                Lahore
+            </p>
+        </div>
+
+        <div class="mt-10">
+            <p class="text-white font-bold text-2xl">Call Us</p>
+            <p class="text-white">+92 333 142 1787
+            </p>
+        </div>
+
+        <div class="mt-10">
+            <p class="text-white font-bold text-2xl">WhatsApp</p>
+            <p class="text-white">+92 333 142 1787
+            </p>
+        </div>
+
+        <div class="mt-10">
+            <p class="text-white font-bold text-2xl">Email</p>
+            <p class="text-white">info@babyplanet.pk
+            </p>
+        </div>
+
+        <div class="mt-10">
+            <p class="text-white font-bold text-2xl">Working Hours</p>
+            <p class="text-white">10:00 - 20:00</p>
+        </div>
+
+        <div class="flex justify-center gap-3">
+            <div class="mt-10 flex justify-center">
+                <img class="h-12"
+                    src="https://cdn.shopify.com/s/files/1/0765/1613/1098/files/babyplanetapplinkandroid.png?v=1787063985"
+                    alt="">
+            </div>
+
+            <div class="mt-10 flex justify-center">
+                <img class="h-12"
+                    src="https://cdn.shopify.com/s/files/1/0765/1613/1098/files/babyplanetapplinkios.png?v=1787063985"
+                    alt="">
+            </div>
+        </div>
+
+        <div class="bg-[#c17fba] h-[1px] mt-8 mx-5"></div>
+
+        <div class="mt-10">
+            <p class="text-white">Be the First to Know</p>
+            <p class="text-white mt-2">Get all the latest information on events,Sales and Offers. SignUp for News Letter
+                Today.</p>
+        </div>
+
+        <div>
+            <input class="border-2 border-[#bf64b6] px-24 py-3 mt-5 bg-white" type="text"
+                placeholder="Your Email Address">
+        </div>
+
+        <div>
+            <button class="border-2 border-[#bf64b6] px-38 text-white py-3 mt-2 bg-[#ba6bb2]">Subscribe</button>
+        </div>
+
+        <div class="flex ms-7 mt-7 gap-3">
+            <input type="checkbox">
+            <p class="text-white">I agree with the terms and conditions.</p>
+        </div>
+    </div>
+
+    <div class="mt-10">
+        <div class="flex gap-80">
+            <p class="ms-5 text-xl text-[#222237]">About</p>
+            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+        </div>
+
+        <div class="flex gap-[270px] mt-2">
+            <p class="ms-5 text-xl text-[#222237]">Information</p>
+            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+        </div>
+
+        <div class="flex gap-[304px] mt-2">
+            <p class="ms-5 text-xl text-[#222237]">Support</p>
+            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+        </div>
+
+        <div class="flex gap-68 mt-2">
+            <p class="ms-5 text-xl text-[#222237]">Community</p>
+            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+        </div>
+
+        <div class="flex gap-[315px] mt-2">
+            <p class="ms-5 text-xl text-[#222237]">Offices</p>
+            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+        </div>
+    </div>
+
+    <footer class="w-full min-h-[89px] bg-[#fdfdfd] flex items-center justify-center">
+        <div class="flex items-center justify-center gap-[3px]">
+            <a href="#"
+                class="w-[50px] h-[50px] rounded-full bg-[#a34a9b] text-white flex items-center justify-center text-[23px] hover:bg-[#843c80] transition-all duration-300">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="#"
+                class="w-[50px] h-[50px] rounded-full bg-[#a34a9b] text-white flex items-center justify-center text-[23px] hover:bg-[#843c80] transition-all duration-300">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+            <a href="#"
+                class="w-[50px] h-[50px] rounded-full bg-[#a34a9b] text-white flex items-center justify-center text-[23px] hover:bg-[#843c80] transition-all duration-300">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="#"
+                class="w-[50px] h-[50px] rounded-full bg-[#a34a9b] text-white flex items-center justify-center text-[23px] hover:bg-[#843c80] transition-all duration-300">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="#"
+                class="w-[50px] h-[50px] rounded-full bg-[#a34a9b] text-white flex items-center justify-center text-[23px] hover:bg-[#843c80] transition-all duration-300">
+                <i class="fa-brands fa-pinterest-p"></i>
+            </a>
+            <a href="#"
+                class="w-[50px] h-[50px] rounded-full bg-[#a34a9b] text-white flex items-center justify-center text-[23px] hover:bg-[#843c80] transition-all duration-300">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
