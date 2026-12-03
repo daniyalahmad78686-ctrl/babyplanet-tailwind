@@ -134,7 +134,8 @@
     <!-- HERO-IMG STARTS -->
 
     <div>
-        <img src="https://babyplanet.pk/cdn/shop/files/06-hp081026.png?v=1791629459&width=1400" alt="">
+        <img class="2xl:w-screen" src="https://babyplanet.pk/cdn/shop/files/06-hp081026.png?v=1791629459&width=1400"
+            alt="">
     </div>
 
     <!-- HER0-IMG ENDS -->
@@ -142,14 +143,15 @@
     <!-- SCAN -SECTION STARTS -->
 
     <div class="mt-15 mx-7">
-        <img src="https://babyplanet.pk/cdn/shop/files/above_footer_copy_2.png?v=1791569564&width=1400" alt="">
+        <img class="2xl:ms-130"
+            src="https://babyplanet.pk/cdn/shop/files/above_footer_copy_2.png?v=1791569564&width=1400" alt="">
     </div>
 
     <!-- SCAN -SECTION ENDS -->
 
     <!-- baby-image starts  -->
 
-    <div class="grid grid-cols-2 mx-5 mt-10 gap-5 lg:flex">
+    <div class="grid grid-cols-2 mx-5 mt-10 gap-5 lg:flex 2xl:flex 2xl:justify-center 2xl:gap-10">
         <div class="relative group overflow-hidden rounded-2xl cursor-pointer">
             <img src="https://babyplanet.pk/cdn/shop/files/02-hp081026.png?v=1791629374&width=400" alt="">
             <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
@@ -590,8 +592,8 @@
 
     <!-- KIDS-FASHION-SECTION STARTS  -->
 
-    <div class="bg-[#9d674d] h-17 mt-15 mx-5 rounded-2xl">
-        <p class="text-white text-5xl flex justify-center font-bold">Kid's Fashion</p>
+    <div class="bg-[#9d674d] h-17 mt-15 mx-5 rounded-2xl flex items-center justify-center">
+        <p class="text-white font-bold text-[30px] text-center">Kid's Fashion</p>
     </div>
 
     <!-- KIDS-FASHION-SECTION ENDS  -->
@@ -657,8 +659,8 @@
 
     <!-- FOOT-WEAR-SECTION STARTS  -->
 
-    <div class="bg-[#7c6e53] h-17 mt-15 mx-5 rounded-2xl">
-        <p class="text-white text-5xl flex justify-center font-bold">FootWear</p>
+    <div class="bg-[#7c6e53] h-17 mt-15 mx-5 rounded-2xl flex items-center justify-center">
+        <p class="text-white text-5xl flex justify-center font-bold text-[40px] text-center">FootWear</p>
     </div>
 
     <!-- FOOT-WEAR-SECTION ENDS  -->
@@ -696,8 +698,8 @@
 
     <!-- MORE-TO-EXPLORE-SEC STARTS  -->
 
-    <div class="bg-[#628b9f] h-17 mt-15 mx-5 rounded-2xl">
-        <p class="text-white text-5xl flex justify-center font-bold">More to Explore</p>
+    <div class="bg-[#628b9f] h-17 mt-15 mx-5 rounded-2xl items-center justify-center">
+        <p class="text-white text-5xl flex justify-center font-bold text-[40px] text-center">More to Explore</p>
     </div>
 
     <!-- MORE-TO-EXPLORE-SEC STARTS  -->
@@ -763,7 +765,7 @@
     <!-- MORE-TO-EXPLORE-IMAGES-SECTION ENDS  -->
 
     <!-- SCAN -SECTION STARTS -->
-    <div class="mt-15 mx-7 group relative cursor-pointer">
+    <div class="mt-15 mx-7 group relative cursor-pointer 2xl:flex 2xl:justify-center">
         <img src="https://babyplanet.pk/cdn/shop/files/above_footer_copy_7567fc83-0ac6-4517-b4d7-5414fc7b3ff7.png?v=1791291118&width=1400"
             alt="">
         <div class="absolute inset-0 bg-white/0 group-hover:bg-white/30 transition duration-300"></div>
@@ -812,36 +814,41 @@
         </div>
     </div>
 
-    <div class="bg-[#a6489c] h-225 mt-10 text-center">
-        <div>
-            <p class="text-white font-bold text-2xl">Address</p>
-            <p class="text-white">Baby planet warehouse, Block A, Zacotex buildings, 1km roohi naala, 22km ferozepur
-                road.
-                Lahore
-            </p>
+    <div class="bg-[#a6489c] h-225 mt-10 text-center lg:h-200">
+        <div class="lg:flex">
+            <div class="lg:mt-10 lg:gap-x-100 lg:ms-10">
+                <p class="text-white font-bold text-2xl">Address</p>
+                <p class="text-white lg:w-90">Baby planet warehouse, Block A, Zacotex buildings, 1km roohi naala, 22km
+                    ferozepur
+                    road.
+                    Lahore
+                </p>
+            </div>
+
+            <div class="mt-10 lg:ms-90 xl:ms-140 2xl:ms-285">
+                <p class="text-white font-bold text-2xl">Call Us</p>
+                <p class="text-white">+92 333 142 1787
+                </p>
+            </div>
         </div>
 
-        <div class="mt-10">
-            <p class="text-white font-bold text-2xl">Call Us</p>
-            <p class="text-white">+92 333 142 1787
-            </p>
-        </div>
-
-        <div class="mt-10">
+        <div class="mt-10 lg:ms-160">
             <p class="text-white font-bold text-2xl">WhatsApp</p>
             <p class="text-white">+92 333 142 1787
             </p>
         </div>
 
-        <div class="mt-10">
-            <p class="text-white font-bold text-2xl">Email</p>
-            <p class="text-white">info@babyplanet.pk
-            </p>
-        </div>
+        <div class="lg:flex">
+            <div class="mt-10 lg:ms-35">
+                <p class="text-white font-bold text-2xl">Email</p>
+                <p class="text-white">info@babyplanet.pk
+                </p>
+            </div>
 
-        <div class="mt-10">
-            <p class="text-white font-bold text-2xl">Working Hours</p>
-            <p class="text-white">10:00 - 20:00</p>
+            <div class="mt-10 lg:ms-115 xl:ms-167 2xl:ms-310">
+                <p class="text-white font-bold text-2xl">Working Hours</p>
+                <p class="text-white">10:00 - 20:00</p>
+            </div>
         </div>
 
         <div class="flex justify-center gap-3">
@@ -865,47 +872,68 @@
             <p class="text-white mt-2">Get all the latest information on events,Sales and Offers. SignUp for News Letter
                 Today.</p>
         </div>
-
         <div>
             <input class="border-2 border-[#bf64b6] px-24 py-3 mt-5 bg-white" type="text"
                 placeholder="Your Email Address">
         </div>
-
         <div>
             <button class="border-2 border-[#bf64b6] px-38 text-white py-3 mt-2 bg-[#ba6bb2]">Subscribe</button>
         </div>
 
-        <div class="flex ms-7 mt-7 gap-3">
+        <div class="flex ms-7 mt-7 gap-3 2xl:flex 2xl:justify-center">
             <input type="checkbox">
             <p class="text-white">I agree with the terms and conditions.</p>
         </div>
     </div>
 
-    <div class="mt-10">
-        <div class="flex gap-80">
+    <div class="mt-10 md:grid md:grid-cols-2">
+        <div class="flex justify-between items-center md:flex-col md:items-start md:gap-5">
             <p class="ms-5 text-xl text-[#222237]">About</p>
-            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+            <p class="hidden md:block md:text-[#8b989d] md:ms-5">About Us</p>
+            <i class="fa-solid fa-plus text-[#a3a3a3] md:!hidden"></i>
         </div>
 
-        <div class="flex gap-[270px] mt-2">
+        <div class="flex justify-between items-center mt-2 md:grid md:grid-cols-1 md:gap-0">
             <p class="ms-5 text-xl text-[#222237]">Information</p>
-            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+            <div class="hidden md:block md:ms-5 md:mt-3 md:space-y-4">
+                <p class="md:text-[#8b989d]">Shipping Policy</p>
+                <p class="md:text-[#8b989d]">Return to Exchange</p>
+                <p class="md:text-[#8b989d]">Payment Options</p>
+                <p class="md:text-[#8b989d]">Terms and Conditions</p>
+            </div>
+            <i class="fa-solid fa-plus text-[#a3a3a3] md:!hidden"></i>
         </div>
 
-        <div class="flex gap-[304px] mt-2">
+
+        <div class="flex justify-between items-center mt-2 md:grid md:grid-cols-1 md:gap-0 md:mt-5">
             <p class="ms-5 text-xl text-[#222237]">Support</p>
-            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+            <div class="hidden md:block md:text-[#8b989d] md:ms-5 md:mt-5 md:space-y-5">
+                <p>Contact Us</p>
+                <p>FAQ's</p>
+            </div>
+            <i class="fa-solid fa-plus text-[#a3a3a3] md:!hidden"></i>
         </div>
 
-        <div class="flex gap-68 mt-2">
+
+        <div class="flex justify-between items-center mt-2 md:grid md:grid-cols-1 md:gap-0 md:mt-5">
             <p class="ms-5 text-xl text-[#222237]">Community</p>
-            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+            <div class="hidden md:block md:text-[#8b989d] md:ms-5 md:space-y-5 md:mt-5">
+                <p>Blog</p>
+                <p>Feedback</p>
+            </div>
+            <i class="fa-solid fa-plus text-[#a3a3a3] md:!hidden"></i>
         </div>
 
-        <div class="flex gap-[315px] mt-2">
+
+        <div class="flex justify-between items-center mt-2 md:grid md:grid-cols-1 md:gap-0">
             <p class="ms-5 text-xl text-[#222237]">Offices</p>
-            <i class="fa-solid fa-plus text-[#a3a3a3]"></i>
+            <div class="hidden md:block md:text-[#8b989d] md:ms-5 md:space-y-5 md:mt-5">
+                <p>Lahore</p>
+                <p>Karachi</p>
+            </div>
+            <i class="fa-solid fa-plus text-[#a3a3a3] md:!hidden"></i>
         </div>
+
     </div>
 
     <footer class="w-full min-h-[89px] bg-[#fdfdfd] flex items-center justify-center">
